@@ -39,7 +39,7 @@ export default function AboutSectionClient({
         >
           <motion.h2
             variants={fadeUp}
-            className="text-4xl md:text-5xl font-bold tracking-tight text-white"
+            className="text-4xl md:text-5xl font-bold tracking-tight text-foreground"
           >
             {heading}
           </motion.h2>
@@ -49,7 +49,7 @@ export default function AboutSectionClient({
               <motion.p
                 key={i}
                 variants={fadeUp}
-                className="text-zinc-400 text-base md:text-[1.05rem] leading-relaxed">
+                className="text-foreground text-base md:text-[1.05rem] leading-relaxed"> {/* text-zinc-400 */}
                 {para}
               </motion.p>
             ))}

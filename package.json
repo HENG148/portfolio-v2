@@ -2,6 +2,11 @@
   "name": "portfolio_v2",
   "version": "0.1.0",
   "private": true,
+  "browserslist": [
+    ">0.3%",
+    "not dead",
+    "not op_mini all"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -20,7 +25,7 @@
     "drizzle-kit": "^0.31.10",
     "drizzle-orm": "^0.45.2",
     "framer-motion": "^13.2.0",
-    "lucide-react": "^1.43.0",
+    "lucide-react": "^1.96.0",
     "next": "16.3.4",
     "next-themes": "^0.4.6",
     "react": "19.2.8",
@@ -33,11 +38,13 @@
     "zod": "^4.5.4"
   },
   "devDependencies": {
+    "@next/bundle-analyzer": "^16.4.6",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "critters": "^0.0.23",
     "eslint": "^9",
     "eslint-config-next": "16.3.4",
     "pg": "^8.23.1",

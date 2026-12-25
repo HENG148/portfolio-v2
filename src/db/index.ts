@@ -1,6 +1,4 @@
-// import { neon, Pool } from "@neondatabase/serverless";
 import * as schema from "./schema";
-// import { drizzle } from "drizzle-orm/neon-http";
 import { drizzle } from "drizzle-orm/node-postgres"
 import { Pool } from "pg";
 
@@ -10,8 +8,11 @@ const pool =
   globalForDb.pool ??
   new Pool({
     connectionString: process.env.DATABASE_URL,
+    ssl: {rejectUnauthorized: false},
     max: 5,
-    connectionTimeoutMillis: 10_000,
+    connectionTimeoutMillis: 20_000,
+    idleTimeoutMillis: 30_000,
+    keepAlive: true
   });
 
 if (process.env.NODE_ENV !== "production") globalForDb.pool = pool;

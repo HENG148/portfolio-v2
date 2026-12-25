@@ -6,6 +6,7 @@ import { useActiveSection } from "@/src/hook/useActiveSection";
 import { motion } from "framer-motion";
 import { SidebarFooter, SidebarHeader, SidebarProfile, SidebarToggle } from "./sidebar-components";
 import { NavButton } from "./sidebar-button";
+import { ThemeToggle } from "@/src/components/theme/theme-toggle";
 
 interface SidebarProps{
   activeSection?: SectionId
@@ -41,7 +42,9 @@ export default function Sidebar({
             {NAV_ITEM.map((item, i) => (
               <NavButton key={item.id} item={item} isActive={active === item.id} collapsed={collapsed} index={i} onClick={handleNavigate} />
             ))}
-          </nav>
+        </nav>
+        
+          {/* <ThemeToggle /> */}
 
           <SidebarFooter collapsed={collapsed} />
           <SidebarToggle collapsed={collapsed} onToggle={toggle} />
