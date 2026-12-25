@@ -28,7 +28,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={cn("h-full", "antialiased", geistSans.variable, geistMono.variable, "font-sans", inter.variable)}
       suppressHydrationWarning
     >
-      <body className="bg-background text-foreground antialiased">
+      <body className="">
         <ThemeProvider>
           {children}
         </ThemeProvider>
